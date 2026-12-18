@@ -79,16 +79,27 @@ macOS 13 Ventura or later, on Apple silicon or Intel. The app is a universal bin
 
 ## Install
 
-Download `Portly-<version>.dmg` from the
-[Releases](https://github.com/SynthelSoftware/portly/releases) page, open it and drag Portly to Applications.
+1. Download `Portly-<version>.dmg` from the [latest release](https://github.com/SynthelSoftware/portly/releases/latest).
+2. Open the DMG and drag Portly into Applications.
+3. Approve Portly once. It isn't notarized by Apple, so macOS blocks the first launch:
 
-Release builds are ad-hoc signed, not notarized, so macOS asks you to approve Portly once:
+   **macOS 15 Sequoia and later**
 
-- **macOS 13 and 14:** in Applications, right-click Portly, choose Open, then Open again in the dialog.
-- **macOS 15 and later:** open Portly once and dismiss the warning. Then go to System Settings > Privacy &
-  Security, scroll to Security, and click Open Anyway next to the Portly message.
+   1. Double-click Portly in Applications. macOS says it can't verify Portly. Click **Done**.
+   2. Open **System Settings > Privacy & Security** and scroll down to **Security**.
+   3. Next to "Portly was blocked to protect your Mac", click **Open Anyway**.
+   4. Enter your password or use Touch ID, then click **Open Anyway** once more.
 
-After that it opens normally.
+   **macOS 13 Ventura and 14 Sonoma**
+
+   1. In Applications, Control-click (or right-click) Portly and choose **Open**.
+   2. Click **Open** in the dialog.
+
+From then on Portly opens like any other app. Its icon appears in the menu bar; open Portly from Applications
+again for its settings window.
+
+Approving only applies to the copy you downloaded. If you're unsure about a download, check it first (below)
+or build Portly from source.
 
 To check the download, put the `.sha256` file from the release next to the DMG and run:
 

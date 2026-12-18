@@ -1,14 +1,21 @@
 ## Install
 
-Download the DMG, open it and drag Portly to Applications.
+1. Download the DMG below, open it and drag Portly into Applications.
+2. Approve Portly once. It isn't notarized by Apple, so macOS blocks the first launch.
 
-## First launch
+**macOS 15 Sequoia and later**
 
-Portly is open source and ad-hoc signed. It is not notarized by Apple, so macOS asks you to approve it once.
+1. Double-click Portly in Applications. macOS says it can't verify Portly. Click **Done**.
+2. Open **System Settings > Privacy & Security** and scroll down to **Security**.
+3. Next to "Portly was blocked to protect your Mac", click **Open Anyway**.
+4. Enter your password or use Touch ID, then click **Open Anyway** once more.
 
-- macOS 13 and 14: right-click Portly in Applications, choose Open, then Open again.
-- macOS 15 and later: open Portly once and dismiss the warning. Then go to System Settings → Privacy & Security,
-  click Open Anyway next to Portly, and confirm with Open.
+**macOS 13 Ventura and 14 Sonoma**
+
+1. In Applications, Control-click (or right-click) Portly and choose **Open**.
+2. Click **Open** in the dialog.
+
+From then on Portly opens like any other app.
 
 ## Verify the download
 
