@@ -18,7 +18,7 @@ struct PortRow: View {
             ProcessIcon(image: icon)
             info
                 .accessibilityElement(children: .ignore)
-                .accessibilityLabel(port.accessibilityDescription)
+                .accessibilityLabel([port.accessibilityDescription, status].compactMap { $0 }.joined(separator: ", "))
                 .accessibilityAddTraits(isHighlighted ? [.isButton, .isSelected] : .isButton)
                 .accessibilityHint("Shows details")
                 .accessibilityAction(.default, onOpen)

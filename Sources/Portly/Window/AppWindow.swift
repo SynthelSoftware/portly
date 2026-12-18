@@ -43,7 +43,8 @@ struct AppWindow: View {
                     .textSelection(.enabled)
             }
         }
-        .accessibilityElement(children: .combine)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("Portly, \(version)")
     }
 
     private var version: String {

@@ -160,7 +160,7 @@ struct ProcessDetailView: View {
                             .labelStyle(.iconOnly)
                     }
                     .buttonStyle(.borderless)
-                    .help("Open http://localhost:\(port)")
+                    .help(Text(verbatim: "Open http://localhost:\(port)"))
                 }
                 Button(action: reveal) {
                     Label("Reveal in Finder", systemImage: "folder")
