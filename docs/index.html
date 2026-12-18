@@ -204,6 +204,12 @@ h2 { font-size: clamp(2.5rem, 5.5vw, 3.5rem); line-height: 1.07; letter-spacing:
 .install li span { color: var(--fg-2); display: block; font-size: 1rem; margin-top: 0.25rem; }
 .install .cta { margin-top: 3rem; }
 
+.credit { text-align: center; padding: 6rem 1.25rem 5rem; }
+.credit img { width: 4rem; height: 4rem; margin: 0 auto 1.5rem; border-radius: 0.875rem; }
+.credit .tag { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.005em; }
+.credit .by { margin: 0.75rem 0 0; font-size: 1.1875rem; color: var(--fg-2); letter-spacing: 0.012em; }
+.credit .by a { color: var(--fg); }
+
 footer { padding: 2.5rem 1.25rem 3rem; background: var(--bg-alt); font-size: 0.75rem; line-height: 1.6; color: var(--fg-2); letter-spacing: -0.01em; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); padding-top: 1.25rem; }
 footer p { margin: 0; }
@@ -350,13 +356,19 @@ footer a { color: var(--fg); }
       </div>
     </div>
   </section>
+
+  <section class="credit" aria-label="Credits">
+    <img src="assets/synthel.png" alt="Synthel" width="64" height="64">
+    <p class="tag">Less made. Better made.</p>
+    <p class="by">Built by <a href="https://github.com/saarv3sh7">Sarvesh Yeutkar</a> at Synthel.</p>
+  </section>
 </main>
 
 <footer>
   <div class="wrap">
     <p>Open source on <a href="https://github.com/SynthelSoftware/portly">GitHub</a> under the Apache License 2.0.
       Contributions welcome. This site uses no cookies or trackers.</p>
-    <p>© 2026 Synthel. Less made. Better made.</p>
+    <p>© 2026 Synthel.</p>
   </div>
 </footer>
 </body>
