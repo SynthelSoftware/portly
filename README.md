@@ -2,7 +2,9 @@
 
 # Portly
 
-Portly is a macOS menu bar app that shows which processes are listening on which ports, and lets you quit them.
+See which app is using each port on your Mac, and stop it with one click.
+
+Portly lives in the menu bar. Click it to see every open port, the app behind it, and a Kill button.
 
 ## What it shows
 
