@@ -1,0 +1,32 @@
+# Build
+.build/
+build/
+DerivedData/
+*.dmg
+*.dSYM/
+.swiftpm/
+
+# Editors / OS
+.vscode/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Secrets
+.env
+.env.*
+*.p12
+*.cer
+*.provisionprofile
+*.mobileprovision
+*.p8
+*.pem
+*.key
+*.keychain-db
+*.certSigningRequest
+
+# Local archives
+*.zip
+
+# Internal planning and test checklists
+docs/
