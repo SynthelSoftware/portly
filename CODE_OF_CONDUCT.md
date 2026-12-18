@@ -1,8 +1,5 @@
 # Code of Conduct
 
-Portly is built by and for its community. We want taking part to be a good experience for everyone,
-regardless of background, identity, experience or the Mac they run.
-
 This project follows the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
 In short:
 

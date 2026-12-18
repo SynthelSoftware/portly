@@ -1,8 +1,5 @@
 # Contributing to Portly
 
-Thanks for helping out. Portly is built in the open by its community, and every kind of contribution helps:
-bug reports, fixes, testing on other Macs and macOS versions, documentation and ideas.
-
 For anything larger than a bug fix, open an issue first so we can agree on the approach before you write the
 code. Issues labelled `good first issue` are a good place to start.
 
@@ -27,7 +24,7 @@ Run `make test`, `make app` and `make check` before opening a pull request. CI r
 be covered by unit tests. The integration tests open real sockets on loopback and spawn `/bin/sleep` children;
 they don't need any special permissions.
 
-## Rules that aren't up for negotiation
+## Hard rules
 
 - **No networking.** No `URLSession`, `Network.framework`, raw sockets, analytics, crash reporting or update
   checks.

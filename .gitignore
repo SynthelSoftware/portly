@@ -25,8 +25,4 @@ xcuserdata/
 *.keychain-db
 *.certSigningRequest
 
-# Local archives
 *.zip
-
-# Internal planning and test checklists
-docs/

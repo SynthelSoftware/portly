@@ -101,9 +101,7 @@ workflow from a tagged commit, verify its build attestation with the [GitHub CLI
 gh attestation verify Portly-<version>.dmg --repo SynthelSoftware/portly
 ```
 
-Portly isn't notarized. Every release is built in public CI from a tagged commit
-(`.github/workflows/release.yml`), and the attestation ties the DMG to that run. If you'd rather run a copy
-signed with your own Developer ID, see [Signing and notarization](#signing-and-notarization).
+To run a copy signed with your own Developer ID, see [Signing and notarization](#signing-and-notarization).
 
 ## Build from source
 
@@ -122,7 +120,6 @@ The version comes from the `VERSION` file.
 
 ### Signing and notarization
 
-Official releases don't use this, but it still works for anyone building their own signed copy.
 `make release` signs with a Developer ID, notarizes and staples both the app and the DMG, and prints the DMG's
 SHA-256. It reads two environment variables:
 
@@ -136,8 +133,7 @@ build to Apple from your machine; the app itself still makes no connections.
 
 ## Contributing
 
-Portly is a community project and contributions are welcome: bug reports, fixes, testing on other Macs and
-macOS versions, and documentation. Start with [CONTRIBUTING.md](CONTRIBUTING.md). Everyone taking part is
+Bug reports, fixes and testing on other Macs and macOS versions are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md). Everyone taking part is
 expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md). To report a security issue, see
 [SECURITY.md](SECURITY.md).
 
