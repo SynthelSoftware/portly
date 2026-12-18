@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0 - 2026-12-18
 
 - Menu bar list of listening TCP ports and bound UDP ports, with port, process name and icon, project
   folder, PID, and the bind address when the port is reachable from outside the Mac.
