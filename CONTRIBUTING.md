@@ -24,6 +24,20 @@ Run `make test`, `make app` and `make check` before opening a pull request. CI r
 be covered by unit tests. The integration tests open real sockets on loopback and spawn `/bin/sleep` children;
 they don't need any special permissions.
 
+### Signing and notarization
+
+Official releases are ad-hoc signed. To build a copy signed with your own Developer ID, `make release` signs,
+notarizes and staples both the app and the DMG, and prints the DMG's SHA-256. It reads two environment
+variables:
+
+| Variable | Value |
+|---|---|
+| `PORTLY_SIGN_IDENTITY` | Your signing identity, for example `Developer ID Application: Name (TEAMID)` |
+| `PORTLY_NOTARY_PROFILE` | A keychain profile created with `xcrun notarytool store-credentials` |
+
+If either is missing, `make app` and `make dmg` stay ad-hoc signed and print a warning, and `make release`
+fails. Notarization uploads the build to Apple from your machine; the app itself still makes no connections.
+
 ## Hard rules
 
 - **No networking.** No `URLSession`, `Network.framework`, raw sockets, analytics, crash reporting or update

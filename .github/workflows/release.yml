@@ -33,6 +33,9 @@ jobs:
       - run: make test
       # make dmg runs the no-network check on the exact app it packages.
       - run: make dmg
+      # A fixed name lets README and website links use releases/latest/download/Portly.dmg. Same bytes as the
+      # versioned DMG, so its checksum and attestation apply unchanged.
+      - run: cp "build/Portly-$VERSION.dmg" build/Portly.dmg
       - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
         with:
           subject-path: build/Portly-*.dmg
@@ -40,5 +43,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: >-
-          gh release create "$GITHUB_REF_NAME" build/Portly-*.dmg build/Portly-*.dmg.sha256
+          gh release create "$GITHUB_REF_NAME" build/Portly-*.dmg build/Portly-*.dmg.sha256 build/Portly.dmg
           --title "Portly $VERSION" --notes-file .github/release-notes.md

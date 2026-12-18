@@ -20,7 +20,7 @@ rather we didn't.
 ## Verifying a release
 
 Each DMG has a `.sha256` checksum and a build attestation. `gh attestation verify Portly-<version>.dmg --repo
-SynthelSoftware/portly` confirms it was built by this repository's release workflow.
+SynthelSoftware/portly --signer-workflow SynthelSoftware/portly/.github/workflows/release.yml` confirms it was built by this repository's release workflow.
 
 ## Scope
 

@@ -19,6 +19,9 @@ From then on Portly opens like any other app.
 
 ## Verify the download
 
+`Portly.dmg` is the same file as `Portly-<version>.dmg`. To check it, run `shasum -a 256 Portly.dmg` and compare
+the result with the hash in the `.sha256` file. To check the versioned file:
+
 Put the DMG and its `.sha256` file in the same folder, then run:
 
 ```
@@ -30,7 +33,8 @@ shasum -a 256 -c Portly-<version>.dmg.sha256
 To confirm this DMG was built by the release workflow from the tagged commit:
 
 ```
-gh attestation verify Portly-<version>.dmg --repo SynthelSoftware/portly
+gh attestation verify Portly-<version>.dmg --repo SynthelSoftware/portly \
+  --signer-workflow SynthelSoftware/portly/.github/workflows/release.yml
 ```
 
 ## Requirements
