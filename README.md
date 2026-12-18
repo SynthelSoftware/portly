@@ -6,6 +6,8 @@ See which app is using each port on your Mac, and stop it with one click.
 
 Portly lives in the menu bar. Click it to see every open port, the app behind it, and a Kill button.
 
+<img src=".github/panel.png" width="340" alt="The Portly panel listing open ports with their processes and Kill buttons">
+
 ## What it shows
 
 Click the menu bar icon to open the list. Each row shows:
